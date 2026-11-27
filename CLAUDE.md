@@ -51,5 +51,6 @@ public/
 - PROGRESS.md: 진행 현황, 결정 기록
 
 ## 운영 원칙
+- 크몽 서비스 주소: https://kmong.com/gig/873024 (아개식권 주문 제작). 크몽에서 가격·조건(흑백, 명함 사이즈 PDF, 하루 완성, 주말 작업 없음, 사람만)을 바꾸면 index.html "그려 드려요" 부분도 같이 고친다.
 - 유지보수 없이 둔다. 미리캔버스 요소(검색어 agae, 유료 여부)나 링크가 바뀌면 이 페이지도 같이 고친다.
 - 되돌리기: Cloudflare Pages > 프로젝트 > Deployments에서 이전 배포의 "Rollback", 또는 `git revert` 후 push.
